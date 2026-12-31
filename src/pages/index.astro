@@ -114,6 +114,16 @@ const description = `${name}의 약력과 블로그`;
 	main :global(a) {
 		color: var(--accent);
 	}
+	main :global(h3 a:has(img)) {
+		display: inline-flex;
+		align-items: center;
+		gap: 12px;
+	}
+	main :global(h3 img) {
+		flex: none;
+		width: 72px;
+		height: 72px;
+	}
 	@media (max-width: 680px) {
 		body {
 			grid-template-columns: 1fr;

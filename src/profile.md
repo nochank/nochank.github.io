@@ -14,11 +14,11 @@ GPU 학습 중 장애가 나면, 마지막으로 승인된 체크포인트부터
 
 ## 자격증
 
-### [AWS Certified Solutions Architect – Professional](https://www.credly.com/badges/378efd3d-9094-4af8-89df-1da34bfc4c44)
+### [![](https://images.credly.com/size/220x220/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png) AWS Certified Solutions Architect – Professional](https://www.credly.com/badges/378efd3d-9094-4af8-89df-1da34bfc4c44)
 
 2026.05 취득 · 2029.05까지 유효
 
-### [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/46a5353f-7691-461a-8063-2cdac88111b1)
+### [![](https://images.credly.com/size/220x220/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png) AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/46a5353f-7691-461a-8063-2cdac88111b1)
 
 2025.12 취득 · 2026.05 갱신 · 2029.05까지 유효
 
