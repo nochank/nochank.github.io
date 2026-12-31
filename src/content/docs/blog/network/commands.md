@@ -1,7 +1,7 @@
 ---
 title: 확인 명령어와 RTT
 sidebar:
-  order: 4
+  order: 6
 ---
 
 4가지 질문 순서대로 연결되었는지 확인하는 명령어

@@ -1,7 +1,7 @@
 ---
 title: 패킷 크기와 RTT 줄이기
 sidebar:
-  order: 5
+  order: 7
 ---
 
 ## 데이터가 전달될 때의 크기
