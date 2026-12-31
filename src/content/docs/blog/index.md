@@ -7,3 +7,5 @@ description: 컴퓨터 과학을 주제별로 정리합니다.
 
 - [네트워크란?](/blog/network/what-is-network/)
 - [네트워크를 이해하는 4가지 질문](/blog/network/four-questions/)
+- [IP 주소와 NAT](/blog/network/ip-address/)
+- [확인 명령어와 RTT](/blog/network/commands/)
