@@ -1,35 +1,19 @@
 // @ts-check
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
 
-import mdx from '@astrojs/mdx';
-import sitemap from '@astrojs/sitemap';
-import { defineConfig, fontProviders } from 'astro/config';
-
-// https://astro.build/config
+// 첫 화면(/)은 src/pages/index.astro 의 약력, 블로그는 /blog 아래의 Starlight
 export default defineConfig({
 	site: 'https://nochank.github.io',
-	integrations: [mdx(), sitemap()],
-	fonts: [
-		{
-			provider: fontProviders.local(),
-			name: 'Atkinson',
-			cssVariable: '--font-atkinson',
-			fallbacks: ['sans-serif'],
-			options: {
-				variants: [
-					{
-						src: ['./src/assets/fonts/atkinson-regular.woff'],
-						weight: 400,
-						style: 'normal',
-						display: 'swap',
-					},
-					{
-						src: ['./src/assets/fonts/atkinson-bold.woff'],
-						weight: 700,
-						style: 'normal',
-						display: 'swap',
-					},
-				],
-			},
-		},
+	integrations: [
+		starlight({
+			title: 'nochank',
+			locales: { root: { label: '한국어', lang: 'ko' } },
+			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/nochank' }],
+			sidebar: [
+				{ label: '블로그 홈', slug: 'blog' },
+				{ label: '네트워크', items: [{ autogenerate: { directory: 'blog/network' } }] },
+			],
+		}),
 	],
 });
