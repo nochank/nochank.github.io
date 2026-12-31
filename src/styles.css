@@ -1,0 +1,11 @@
+/* 약력과 블로그가 함께 쓰는 글꼴 */
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+
+:root:root {
+	--sl-font: 'Pretendard Variable';
+}
+
+body {
+	word-break: keep-all;
+	overflow-wrap: break-word;
+}

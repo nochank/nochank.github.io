@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import photo from '../assets/profile.jpg';
 import { Content } from '../profile.md';
+import '../styles.css';
 
 const name = '노찬경';
 const description = `${name}의 약력과 블로그`;
@@ -18,6 +19,13 @@ const description = `${name}의 약력과 블로그`;
 		<link rel="canonical" href={Astro.site} />
 		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 		<title>{name}</title>
+		<script is:inline>
+			// 블로그에서 고른 밝은/어두운 화면을 그대로 따른다
+			try {
+				const theme = localStorage.getItem('starlight-theme');
+				if (theme) document.documentElement.style.colorScheme = theme;
+			} catch {}
+		</script>
 	</head>
 	<body>
 		<aside>
@@ -36,10 +44,10 @@ const description = `${name}의 약력과 블로그`;
 <style>
 	:root {
 		color-scheme: light dark;
-		--text: light-dark(#23262f, #e6e8ee);
-		--muted: light-dark(#5b6070, #a3a9b8);
-		--line: light-dark(#e2e4ea, #343844);
-		--accent: light-dark(#3447e0, #a5b1ff);
+		--text: light-dark(oklch(14.5% 0 0), oklch(98.5% 0 0));
+		--muted: light-dark(oklch(50% 0 0), oklch(70.8% 0 0));
+		--line: light-dark(oklch(92.2% 0 0), oklch(26.9% 0 0));
+		--background: light-dark(oklch(100% 0 0), oklch(14.5% 0 0));
 	}
 	body {
 		display: grid;
@@ -49,10 +57,10 @@ const description = `${name}의 약력과 블로그`;
 		margin: 0 auto;
 		padding: 64px 24px;
 		color: var(--text);
-		background: light-dark(#fff, #17181c);
-		font-family: system-ui, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+		background: var(--background);
+		font-family: 'Pretendard Variable', system-ui, 'Malgun Gothic', sans-serif;
+		-webkit-font-smoothing: antialiased;
 		line-height: 1.7;
-		word-break: keep-all;
 	}
 	aside img {
 		display: block;
@@ -79,18 +87,19 @@ const description = `${name}의 약력과 블로그`;
 	nav a {
 		padding: 6px 12px;
 		border: 1px solid var(--line);
-		border-radius: 6px;
+		border-radius: 8px;
+		font-size: 0.9rem;
+		font-weight: 500;
 		color: var(--text);
 		text-decoration: none;
 	}
 	nav a:hover {
-		border-color: var(--accent);
+		border-color: var(--text);
 	}
 	nav .blog {
-		border-color: light-dark(#3447e0, #4a5bf0);
-		background: light-dark(#3447e0, #4a5bf0);
-		color: #fff;
-		font-weight: 600;
+		border-color: var(--text);
+		background: var(--text);
+		color: var(--background);
 	}
 	main :global(h2) {
 		margin: 40px 0 16px;
@@ -112,7 +121,9 @@ const description = `${name}의 약력과 블로그`;
 		color: var(--muted);
 	}
 	main :global(a) {
-		color: var(--accent);
+		color: inherit;
+		text-decoration-color: var(--muted);
+		text-underline-offset: 4px;
 	}
 	main :global(h3 a:has(img)) {
 		display: inline-flex;
