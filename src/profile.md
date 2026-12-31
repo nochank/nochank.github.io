@@ -14,6 +14,10 @@ GPU 학습 중 장애가 나면, 마지막으로 승인된 체크포인트부터
 
 ## 자격증
 
+### AWS Certified Solutions Architect – Professional
+
+2026.05 취득
+
 ### AWS Certified Solutions Architect – Associate
 
 2026.05 갱신 · 2029.05까지 유효
